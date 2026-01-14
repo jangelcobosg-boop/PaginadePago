@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasarela de Pago</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    
+    <div class="payment__block container">
+  <form id="payment-form flex-column">
+    <h2 class="text--md">Detalles de Pago</h2>
+
+    <div class="payment__items">
+      <label for="card-name">Nombre en la tarjeta</label>
+      <input type="text" id="card-name" placeholder="Juan Pérez" required>
+    </div>
+
+    <div class="payment__items">
+      <label for="card-number">Número de tarjeta</label>
+      <input type="text" id="card-number" inputmode="numeric" placeholder="0000 0000 0000 0000" maxlength="19" required>
+    </div>
+
+    <div class="payment__group">
+      <div class="payment__items">
+        <label for="expiry">Expira (MM/AA)</label>
+        <input type="text" id="expiry" placeholder="MM/AA" maxlength="5" required>
+      </div>
+
+      <div class="payment__items">
+        <label for="cvc">CVC</label>
+        <input type="text" id="cvc" inputmode="numeric" placeholder="123" maxlength="4" required>
+      </div>
+    </div>
+
+    <button type="submit" class="payment__btn">Pagar Ahora</button>
+    
+    <p class="payment__security text--sm">🔒 Pago seguro y encriptado</p>
+  </form>
+</div>
+
+</body>
+</html>
